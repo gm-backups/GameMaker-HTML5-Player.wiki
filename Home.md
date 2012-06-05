@@ -1,3 +1,4 @@
+***
 # What is it?
 GHP is the assortment of JavaScript files that run the game. GHPC is the Java converter that creates a working GHP game from a GameMaker file.
 
