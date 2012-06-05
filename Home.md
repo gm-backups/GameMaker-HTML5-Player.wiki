@@ -16,3 +16,5 @@ When deploying on a server, you may want to rename main.html to index.html.
 
 # Troubleshooting
 If you can't get the program to work, email me and I'll try to assist you. Please provide your OS, the GM file version, and any command-line output.
+
+If you feel that it is a bigger problem, feel free to [open an issue](https://github.com/piluke/GameMaker-HTML5-Player/issues/new).
