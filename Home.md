@@ -1,0 +1,1 @@
+Welcome to the GameMaker-HTML5-Player wiki!
